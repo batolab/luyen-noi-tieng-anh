@@ -17,4 +17,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 04 | Trọng âm câu & nhịp ngắt tự nhiên | series-a-cong-so-thuyet-trinh/bai-04-trong-am-cau-nhip-ngat/ |
 
+| 05 | Nói về công việc hiện tại và vai trò của mình | series-a-cong-so-thuyet-trinh/bai-05-cong-viec-hien-tai-vai-tro/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
