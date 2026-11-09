@@ -15,4 +15,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 03 | Giới thiệu dự án trong 1 phút | series-a-cong-so-thuyet-trinh/bai-03-gioi-thieu-du-an-1-phut/ |
 
+| 04 | Trọng âm câu & nhịp ngắt tự nhiên | series-a-cong-so-thuyet-trinh/bai-04-trong-am-cau-nhip-ngat/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
