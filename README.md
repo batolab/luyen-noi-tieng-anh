@@ -19,4 +19,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 05 | Nói về công việc hiện tại và vai trò của mình | series-a-cong-so-thuyet-trinh/bai-05-cong-viec-hien-tai-vai-tro/ |
 
+| 06 | Nói về kinh nghiệm và thế mạnh | series-a-cong-so-thuyet-trinh/bai-06-kinh-nghiem-diem-manh/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
