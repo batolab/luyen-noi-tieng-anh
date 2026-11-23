@@ -21,4 +21,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 06 | Nói về kinh nghiệm và thế mạnh | series-a-cong-so-thuyet-trinh/bai-06-kinh-nghiem-diem-manh/ |
 
+| 07 | Hỏi & trả lời câu hỏi làm quen (small talk công sở) | series-a-cong-so-thuyet-trinh/bai-07-small-talk-cong-so/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
