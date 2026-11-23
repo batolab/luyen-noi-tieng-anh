@@ -23,4 +23,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 07 | Hỏi & trả lời câu hỏi làm quen (small talk công sở) | series-a-cong-so-thuyet-trinh/bai-07-small-talk-cong-so/ |
 
+| 08 | Giới thiệu một đồng nghiệp / một nhóm | series-a-cong-so-thuyet-trinh/bai-08-gioi-thieu-dong-nghiep-nhom/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
