@@ -29,4 +29,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 10 | Tổng kết Giai đoạn 1: bài giới thiệu hoàn chỉnh 1 phút | series-a-cong-so-thuyet-trinh/bai-10-gioi-thieu-hoan-chinh-1-phut/ |
 
+| 11 | Báo cáo tiến độ công việc trong 1 phút | series-a-cong-so-thuyet-trinh/bai-11-bao-cao-tien-do-1-phut/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
