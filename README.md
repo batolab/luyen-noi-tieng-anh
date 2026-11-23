@@ -27,4 +27,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 09 | Nói về mục tiêu nghề nghiệp ngắn gọn | series-a-cong-so-thuyet-trinh/bai-09-muc-tieu-nghe-nghiep/ |
 
+| 10 | Tổng kết Giai đoạn 1: bài giới thiệu hoàn chỉnh 1 phút | series-a-cong-so-thuyet-trinh/bai-10-gioi-thieu-hoan-chinh-1-phut/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
