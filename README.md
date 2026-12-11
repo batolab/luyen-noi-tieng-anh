@@ -33,4 +33,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 12 | Báo cáo có số liệu / ngày tháng | series-a-cong-so-thuyet-trinh/bai-12-bao-cao-so-lieu-ngay-thang/ |
 
+| 13 | Báo cáo sự cố | series-a-cong-so-thuyet-trinh/bai-13-bao-cao-su-co/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
