@@ -39,4 +39,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 15 | Xin hỗ trợ | series-a-cong-so-thuyet-trinh/bai-15-xin-ho-tro/ |
 
+| 16 | Tổng kết họp | series-a-cong-so-thuyet-trinh/bai-16-tong-ket-hop/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
