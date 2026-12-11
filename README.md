@@ -37,4 +37,6 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 14 | Báo cáo trễ tiến độ | series-a-cong-so-thuyet-trinh/bai-14-bao-cao-tre-tien-do/ |
 
+| 15 | Xin hỗ trợ | series-a-cong-so-thuyet-trinh/bai-15-xin-ho-tro/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
