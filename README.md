@@ -41,4 +41,15 @@ Tài liệu miễn phí đi kèm các tập podcast của Page **Nói Tiếng An
 
 | 16 | Tổng kết họp | series-a-cong-so-thuyet-trinh/bai-16-tong-ket-hop/ |
 
+## Series 1000 cụm cốt lõi
+125 bài × 8 cụm = 1000 cụm tiếng Anh thông dụng nhất, học theo tình huống đời sống: đoán trước — đáp án sau, rồi tự nói bằng chuyện thật của bạn.
+
+| Bài | Tên bài | Thư mục |
+|---|---|---|
+| EN1000-01 (Bài 01/125) | Một ngày bận rộn | series-1000-cum-cot-loi/en1000-01-mot-ngay-ban-ron/ |
+| EN1000-02 (Bài 02/125) | Buổi sáng ở nhà | series-1000-cum-cot-loi/en1000-02-buoi-sang-o-nha/ |
+| EN1000-03 (Bài 03/125) | Gia đình của tôi | series-1000-cum-cot-loi/en1000-03-gia-dinh-cua-toi/ |
+| EN1000-04 (Bài 04/125) | Thời gian và lịch trình | series-1000-cum-cot-loi/en1000-04-thoi-gian-va-lich-trinh/ |
+| EN1000-05 (Bài 05/125) | Bữa ăn hằng ngày | series-1000-cum-cot-loi/en1000-05-bua-an-hang-ngay/ |
+
 Các series tiếp theo (đời sống, phỏng vấn & xin việc, du lịch, xã giao…) sẽ mở khi Series A chạy ổn định.
